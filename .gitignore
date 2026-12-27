@@ -1,0 +1,22 @@
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local secrets / env
+.env
+.env.*
+
+# Temporary download / transfer staging
+temp/*
+!temp/.gitkeep
+
+# Local clone of softono/awesome-docker-apps
+awesome-docker-apps/
+
